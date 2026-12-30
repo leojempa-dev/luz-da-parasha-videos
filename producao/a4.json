@@ -1,0 +1,261 @@
+{
+ "slug": "shemot-4",
+ "voice": 9,
+ "speed": 1.0,
+ "scenes": [
+  {
+   "type": "hero",
+   "say": [
+    "Um arbusto pega fogo no deserto, e não queima.",
+    "Mas o maior segredo não está no fogo.",
+    "Está em três palavras, e em uma conta."
+   ],
+   "shots": [
+    "28",
+    "28",
+    "04"
+   ]
+  },
+  {
+   "type": "title",
+   "title": "Shemot",
+   "he": "שמות",
+   "sub": "4ª aliá · leitura de quarta-feira",
+   "ref": "Êxodo 3:1–15",
+   "date": "30 de dezembro de 2026  ·  20 de Tevet 5787",
+   "say": [
+    "Hoje, vinte de Tevet.",
+    "{Parashá Shemot|Parashá Shemot}, quarta {aliá|aliá}. Êxodo, capítulo três.",
+    "São quatro códigos. E o último depende de uma única letra que falta."
+   ],
+   "shots": [
+    "11",
+    "11",
+    "11"
+   ]
+  },
+  {
+   "type": "hero",
+   "label": "A leitura",
+   "say": [
+    "{Moshé|Moshé} cresceu no palácio do Egito.",
+    "Agora é pastor no deserto. Mas seu povo continua escravo.",
+    "No monte {Chorev|Rorév}, ele vê um arbusto de espinhos em chamas."
+   ],
+   "shots": [
+    "12",
+    "02",
+    "28"
+   ]
+  },
+  {
+   "type": "verse",
+   "label": "O detalhe",
+   "he": "וירא ה׳ כי סר לראות ויקרא אליו",
+   "pt": "“O Eterno viu que ele se desviou para olhar, e o chamou.”",
+   "ref": "Êxodo 3:4",
+   "say": [
+    "O texto diz: o Eterno viu que ele se desviou para olhar, e o chamou.",
+    "Repare na ordem: primeiro, Moshé para. Só depois, a voz fala."
+   ],
+   "shots": [
+    "05",
+    "05"
+   ]
+  },
+  {
+   "type": "count",
+   "label": "Código 1",
+   "he": "הסנה",
+   "tr": "ha-sné · o arbusto",
+   "n": 5,
+   "foot": "5 vezes · 5 livros da Torá",
+   "say": [
+    "Primeiro código espiritual.",
+    "A palavra {ha-sné|rasnê}, o arbusto, aparece cinco vezes nesta passagem.",
+    "Uma leitura mística liga essas cinco vezes aos cinco livros da Torá."
+   ],
+   "shots": [
+    "07",
+    "07",
+    "07"
+   ],
+   "fonte": "Êxodo 3:2–4"
+  },
+  {
+   "type": "hero",
+   "label": "Código 2",
+   "foot": "Shemot Rabá 2:5",
+   "say": [
+    "Segundo código espiritual. Por que um espinheiro, e não um grande cedro?",
+    "O {Midrash|Midrash} responde: para ensinar que não existe lugar vazio da Presença divina.",
+    "Quem está no meio da dor também não está fora do alcance d’Ele."
+   ],
+   "shots": [
+    "06",
+    "07",
+    "03"
+   ]
+  },
+  {
+   "type": "name",
+   "label": "Código 3",
+   "he": "אהיה אשר אהיה",
+   "tr": "Ehyê asher Ehyê",
+   "pt": "“Serei o que Serei”",
+   "say": [
+    "Terceiro código espiritual: o Nome. {Moshé|Moshé} pergunta: se o povo perguntar quem me enviou, o que eu respondo?",
+    "E ouve três palavras: {Ehyê asher Ehyê|Érriê, ashér, Érriê}. Serei o que Serei."
+   ],
+   "shots": [
+    "08",
+    "08"
+   ],
+   "fonte": "Êxodo 3:14"
+  },
+  {
+   "type": "letras",
+   "say": [
+    "Para entender: em hebraico, cada letra também é um número.",
+    "Somando as letras, cada palavra ganha um valor. E valores iguais revelam uma ligação. Isso se chama {gematria|guemátria}."
+   ],
+   "shots": [
+    "11",
+    "11"
+   ],
+   "label": "Entenda"
+  },
+  {
+   "type": "sum",
+   "label": "A conta",
+   "letters": [
+    [
+     "א",
+     1
+    ],
+    [
+     "ה",
+     5
+    ],
+    [
+     "י",
+     10
+    ],
+    [
+     "ה",
+     5
+    ]
+   ],
+   "total": 21,
+   "say": [
+    "Veja a palavra {Ehyê|Érriê}, que significa: Serei.",
+    "{Alef|Álef} vale um, mais {Hê|Rê}, cinco, mais {Yud|Iúd}, dez, mais {Hê|Rê}, cinco: vinte e um."
+   ],
+   "shots": [
+    "08",
+    "08"
+   ],
+   "fonte": "Êxodo 3:14"
+  },
+  {
+   "type": "product",
+   "label": "A conta",
+   "a": 21,
+   "b": 21,
+   "r": 441,
+   "he": "אמת",
+   "tr": "Emet · verdade",
+   "letters": "א 1 + מ 40 + ת 400",
+   "say": [
+    "Na resposta, essa palavra aparece duas vezes. Então, multiplicamos uma pela outra.",
+    "Vinte e um vezes vinte e um: quatrocentos e quarenta e um.",
+    "E esse é o valor exato de outra palavra: {Emet|Emét}. Verdade.",
+    "Percebe a mensagem? Quando Ele promete “Serei”, essa promessa é verdade."
+   ],
+   "shots": [
+    "26",
+    "26",
+    "26",
+    "28"
+   ],
+   "fonte": "gematria tradicional"
+  },
+  {
+   "type": "missing",
+   "label": "Código 4",
+   "full": "לעולם",
+   "tr1": "leolam · para sempre",
+   "short": "לעלם",
+   "tr2": "le’alem · ocultar",
+   "ref": "Rashi, Êxodo 3:15",
+   "say": [
+    "Quarto código espiritual. “Este é o Meu nome para sempre.”",
+    "Só que a palavra {leolam|leolám}, para sempre, está escrita sem a letra {vav|váv}.",
+    "{Rashi|Rashi} explica: assim, ela pode ser lida como ocultar.",
+    "Por isso, o Nome não é pronunciado como está escrito."
+   ],
+   "shots": [
+    "11",
+    "11",
+    "11",
+    "11"
+   ]
+  },
+  {
+   "type": "hero",
+   "label": "Ensinamento do dia",
+   "foot": "Rashi, Êxodo 3:14 · Talmud, Berachot 9b",
+   "say": [
+    "O ensinamento do dia. {Rashi|Rashi} lê Serei o que Serei assim:",
+    "Estarei com eles nesta dor, e nas próximas.",
+    "O fogo é a sua dificuldade. O arbusto é você.",
+    "Arde, mas não se consome. Porque não está sozinho."
+   ],
+   "shots": [
+    "09",
+    "09",
+    "26",
+    "13"
+   ],
+   "abre": "Ensinamento do dia",
+   "frase": "Arde, mas não se consome. Porque não está sozinho."
+  },
+  {
+   "type": "practice",
+   "label": "Prática do dia",
+   "he": "הנני",
+   "tr": "Hinêni · Eis-me aqui",
+   "say": [
+    "A prática do dia. Pare um minuto diante de algo que você vê todo dia.",
+    "Olhe de verdade. E responda como {Moshé|Moshé}: {Hinêni|Rinêni}. Eis-me aqui."
+   ],
+   "shots": [
+    "10",
+    "05"
+   ],
+   "abre": "Prática do dia",
+   "frase": "Pare um minuto. Olhe de verdade."
+  },
+  {
+   "type": "end",
+   "title": "@LuzDaParasha3D",
+   "sub": "Amanhã: 5ª aliá · Êxodo 3:16 – 4:17",
+   "say": [
+    "Amanhã, a quinta {aliá|aliá}.",
+    "Inscreva-se, e compartilhe."
+   ],
+   "shots": [
+    "13",
+    "13"
+   ]
+  }
+ ],
+ "gancho": [
+  "O fogo que arde",
+  "e não consome"
+ ],
+ "fontes": [
+  "Êxodo 3:1–15 · Rashi",
+  "Talmud, Berachot 9b · Shemot Rabá 2:5"
+ ]
+}

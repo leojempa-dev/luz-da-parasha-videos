@@ -1,0 +1,218 @@
+{
+ "slug": "shemot-5",
+ "voice": 9,
+ "speed": 0.92,
+ "gancho": [
+  "O cajado que virou",
+  "serpente"
+ ],
+ "fontes": [
+  "Êxodo 3:16 – 4:17 · Gênesis 50:24",
+  "Rashi, Êxodo 3:18, 4:3 · gematria tradicional"
+ ],
+ "scenes": [
+  {
+   "type": "hero",
+   "say": [
+    "Um pastor joga o cajado no chão, e ele vira uma serpente.",
+    "Mas o sinal não era só para o povo. Era também para ele."
+   ],
+   "shots": [
+    "40",
+    "02"
+   ]
+  },
+  {
+   "type": "title",
+   "say": [
+    "Parashá Shemot, quinta aliá.",
+    "Êxodo, capítulos três e quatro.",
+    "São quatro códigos. E o último explica por que Moshé foi o escolhido."
+   ],
+   "shots": [
+    "11",
+    "11",
+    "11"
+   ],
+   "title": "Shemot",
+   "he": "שמות",
+   "sub": "5ª aliá · leitura de quinta-feira",
+   "ref": "Êxodo 3:16 – 4:17",
+   "date": "31 de dezembro de 2026  ·  21 de Tevet 5787"
+  },
+  {
+   "type": "hero",
+   "say": [
+    "Diante da sarça, Moshé recebe a missão: reunir os anciãos, e falar com o Faraó.",
+    "Mas ele responde: não vão acreditar em mim.",
+    "Então recebe três sinais: o cajado, a mão, e a água do rio.",
+    "Mesmo assim, ele diz: eu não sei falar."
+   ],
+   "shots": [
+    "28",
+    "05",
+    "40",
+    "44"
+   ],
+   "label": "A leitura"
+  },
+  {
+   "type": "verse",
+   "say": [
+    "Primeiro código espiritual: uma senha. {Pakod pakadti|Pakód pakádeti}. Eu Me lembrei de vocês.",
+    "Rashi explica: era um sinal antigo, passado por Jacó e por José.",
+    "Quem viesse com essas palavras traria a redenção.",
+    "Uma promessa guardada, de pai para filho, durante toda a escravidão."
+   ],
+   "shots": [
+    "41",
+    "45",
+    "45",
+    "41"
+   ],
+   "label": "Código 1",
+   "he": "פקד פקדתי אתכם",
+   "pt": "“Certamente Me lembrei de vocês.”",
+   "ref": "Êxodo 3:16 · Gênesis 50:24 · Rashi 3:18"
+  },
+  {
+   "type": "verse",
+   "say": [
+    "Segundo código espiritual. Por que uma serpente?",
+    "Rashi responde: Moshé tinha dito que o povo não acreditaria.",
+    "Falou mal deles. E a fala que fere é o ofício da serpente do Éden, a primeira a falar mal de alguém.",
+    "Antes de libertar alguém, é preciso acreditar nele."
+   ],
+   "shots": [
+    "40",
+    "40",
+    "40",
+    "03"
+   ],
+   "label": "Código 2",
+   "he": "ויהי לנחש",
+   "pt": "“E virou uma serpente.”",
+   "ref": "Êxodo 4:3 · Rashi"
+  },
+  {
+   "type": "sum",
+   "say": [
+    "Terceiro código espiritual. Em hebraico, cada letra também é um número. Serpente se diz {nachash|x}.",
+    "{Nun|x} vale cinquenta, mais {Chet|x}, oito, mais {Shin|x}, trezentos: trezentos e cinquenta e oito."
+   ],
+   "shots": [
+    "42",
+    "42"
+   ],
+   "label": "Código 3",
+   "letters": [
+    [
+     "נ",
+     50
+    ],
+    [
+     "ח",
+     8
+    ],
+    [
+     "ש",
+     300
+    ]
+   ],
+   "total": 358,
+   "fonte": "Êxodo 4:3"
+  },
+  {
+   "type": "sum",
+   "say": [
+    "E {Mashiach|Mashíarr}, o redentor?",
+    "{Mem|x} vale quarenta, mais {Shin|x}, trezentos, mais {Yud|x}, dez, mais {Chet|x}, oito: trezentos e cinquenta e oito. O mesmo número. Dentro do que assusta, já está escondida a redenção."
+   ],
+   "shots": [
+    "42",
+    "42"
+   ],
+   "label": "O mesmo número",
+   "letters": [
+    [
+     "מ",
+     40
+    ],
+    [
+     "ש",
+     300
+    ],
+    [
+     "י",
+     10
+    ],
+    [
+     "ח",
+     8
+    ]
+   ],
+   "total": 358,
+   "fonte": "gematria tradicional"
+  },
+  {
+   "type": "verse",
+   "say": [
+    "Quarto código espiritual. Moshé diz: sou pesado de boca.",
+    "O Egito escravizou com boca suave. A redenção vem por uma boca pesada, mas verdadeira.",
+    "E a resposta do Eterno é: Eu estarei com a tua boca."
+   ],
+   "shots": [
+    "44",
+    "44",
+    "44"
+   ],
+   "label": "Código 4",
+   "he": "כי כבד פה וכבד לשון אנכי",
+   "pt": "“Sou pesado de boca e pesado de língua.”",
+   "ref": "Êxodo 4:10–12"
+  },
+  {
+   "type": "hero",
+   "say": [
+    "O ensinamento do dia. O que assusta você pode virar apoio na sua mão.",
+    "Moshé só recuperou o cajado quando segurou aquilo de que fugia."
+   ],
+   "shots": [
+    "42",
+    "02"
+   ],
+   "label": "Ensinamento do dia",
+   "abre": "Ensinamento do dia",
+   "frase": "O que assusta você pode virar apoio na sua mão."
+  },
+  {
+   "type": "practice",
+   "say": [
+    "A prática do dia. Pense em algo bom sobre alguém em quem você deixou de acreditar.",
+    "E diga isso a essa pessoa."
+   ],
+   "shots": [
+    "10",
+    "10"
+   ],
+   "label": "Prática do dia",
+   "he": "פקד",
+   "tr": "Pakod · Lembrar",
+   "abre": "Prática do dia",
+   "frase": "Diga algo bom a alguém em quem você deixou de acreditar."
+  },
+  {
+   "type": "end",
+   "say": [
+    "Amanhã, a sexta aliá.",
+    "Inscreva-se, e compartilhe."
+   ],
+   "shots": [
+    "09",
+    "09"
+   ],
+   "title": "@LuzDaParasha3D",
+   "sub": "Amanhã: 6ª aliá · Êxodo 4:18–31"
+  }
+ ]
+}

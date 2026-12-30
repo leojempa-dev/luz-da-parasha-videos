@@ -1,0 +1,195 @@
+{
+ "slug": "shemot-3",
+ "voice": 9,
+ "speed": 0.92,
+ "scenes": [
+  {
+   "type": "hero",
+   "say": [
+    "Ele tinha tudo: palácio, comida, segurança.",
+    "Bastou sair pela porta, e olhar, para perder tudo isso. E encontrar a sua missão."
+   ],
+   "shots": [
+    "12",
+    "22"
+   ]
+  },
+  {
+   "type": "title",
+   "say": [
+    "Parashá Shemot, terceira aliá.",
+    "Êxodo, capítulo dois, do versículo onze ao vinte e cinco.",
+    "São quatro códigos. E o último muda o jeito de entender o silêncio do céu."
+   ],
+   "shots": [
+    "24",
+    "24",
+    "24"
+   ],
+   "title": "Shemot",
+   "he": "שמות",
+   "sub": "3ª aliá · leitura de terça-feira",
+   "ref": "Êxodo 2:11–25",
+   "date": "29 de dezembro de 2026  ·  19 de Tevet 5787"
+  },
+  {
+   "type": "hero",
+   "say": [
+    "Moshé cresce, e sai ao encontro dos seus irmãos.",
+    "Ele vê um egípcio espancando um hebreu, e intervém. O egípcio morre.",
+    "O Faraó quer matá-lo. Moshé foge para a terra de {Midian|Midiã}.",
+    "Junto a um poço, defende sete irmãs, e se casa com uma delas: Tsiporá."
+   ],
+   "shots": [
+    "22",
+    "03",
+    "24",
+    "23"
+   ],
+   "label": "A leitura"
+  },
+  {
+   "type": "verse",
+   "say": [
+    "Primeiro código espiritual. Uma palavra pequena, em hebraico, {vayar|vaiár}: e viu.",
+    "Ele podia olhar e seguir em frente. Rashi explica: ele deu os olhos e o coração para sofrer com eles.",
+    "Ver, na Torá, não é só enxergar. É deixar que a dor do outro entre. Foi esse olhar que fez dele um líder."
+   ],
+   "shots": [
+    "22",
+    "22",
+    "22"
+   ],
+   "label": "Código 1",
+   "he": "ויצא אל אחיו וירא בסבלתם",
+   "pt": "“Saiu aos seus irmãos e viu os seus sofrimentos.”",
+   "ref": "Êxodo 2:11 · Rashi"
+  },
+  {
+   "type": "verse",
+   "say": [
+    "Segundo código espiritual. Moshé olha para um lado e para o outro, e vê que não há homem.",
+    "À primeira vista: ninguém estava olhando.",
+    "Mas há outra leitura: não havia ninguém disposto a agir. Todos viam, e ninguém se mexia.",
+    "E os sábios ensinam: onde não há homens, esforça-te para ser um homem."
+   ],
+   "shots": [
+    "03",
+    "03",
+    "03",
+    "03"
+   ],
+   "label": "Código 2",
+   "he": "וירא כי אין איש",
+   "pt": "“E viu que não havia homem.”",
+   "ref": "Êxodo 2:12 · Pirkê Avot 2:5"
+  },
+  {
+   "type": "mirror",
+   "say": [
+    "Terceiro código espiritual: o poço. Em hebraico, se diz {beér|beér}.",
+    "São três letras: {Bet|x}, {Alef|x} e {Resh|x}. Troque a ordem, e aparece {bará|bará}: criou. É a segunda palavra da Torá.",
+    "Junto a um poço começaram os casamentos de Isaac, de Jacó e de Moshé.",
+    "No deserto, quando tudo parece seco, algo novo já está sendo criado."
+   ],
+   "shots": [
+    "23",
+    "23",
+    "23",
+    "23"
+   ],
+   "label": "Código 3",
+   "frm": [
+    "ב",
+    "א",
+    "ר"
+   ],
+   "to": [
+    "ב",
+    "א",
+    "ר"
+   ],
+   "perm": [
+    0,
+    2,
+    1
+   ],
+   "tr1": "beér · poço",
+   "tr2": "bará · criou",
+   "foot": "Êxodo 2:15 · Gênesis 1:1",
+   "at": 1
+  },
+  {
+   "type": "verse",
+   "say": [
+    "Quarto código espiritual. O povo geme, e a Torá usa quatro verbos seguidos.",
+    "{D’us|Dêus} ouviu o gemido. Lembrou da aliança. Viu os filhos de Israel. E soube.",
+    "Cada verbo é um passo: do som, à memória, ao olhar, até o coração. Por fora, nada tinha mudado. No alto, tudo já estava em movimento."
+   ],
+   "shots": [
+    "25",
+    "25",
+    "25"
+   ],
+   "label": "Código 4",
+   "he": "וישמע ויזכר וירא וידע",
+   "pt": "Ouviu · Lembrou · Viu · Soube",
+   "ref": "Êxodo 2:24–25"
+  },
+  {
+   "type": "hero",
+   "say": [
+    "O ensinamento do dia. O líder não nasceu quando ganhou poder. Nasceu quando não conseguiu virar o rosto.",
+    "E o silêncio do céu nem sempre é ausência. Às vezes, é preparação.",
+    "Enquanto o povo clamava, Moshé já estava no deserto, cada vez mais perto da sarça."
+   ],
+   "shots": [
+    "22",
+    "25",
+    "02"
+   ],
+   "label": "Ensinamento do dia",
+   "abre": "Ensinamento do dia",
+   "frase": "O líder nasce quando não consegue virar o rosto."
+  },
+  {
+   "type": "practice",
+   "say": [
+    "A prática do dia. Repare em alguém que está carregando peso demais.",
+    "Não precisa resolver tudo. Pergunte: como posso ajudar?",
+    "Foi com um olhar assim que tudo começou."
+   ],
+   "shots": [
+    "23",
+    "23",
+    "13"
+   ],
+   "label": "Prática do dia",
+   "he": "וירא",
+   "tr": "Vayar · E viu",
+   "abre": "Prática do dia",
+   "frase": "Pergunte a alguém: como posso ajudar?"
+  },
+  {
+   "type": "end",
+   "say": [
+    "A seguir, a quarta aliá: a sarça que arde, e não se consome.",
+    "Inscreva-se, compartilhe, e estude a parashá inteira, uma leitura de cada vez."
+   ],
+   "shots": [
+    "04",
+    "27"
+   ],
+   "title": "@LuzDaParasha3D",
+   "sub": "A seguir: 4ª aliá · Êxodo 3:1–15"
+  }
+ ],
+ "gancho": [
+  "O olhar que mudou",
+  "uma vida inteira"
+ ],
+ "fontes": [
+  "Êxodo 2:11–25 · Rashi",
+  "Pirkê Avot 2:5"
+ ]
+}

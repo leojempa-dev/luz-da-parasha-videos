@@ -1,0 +1,204 @@
+{
+ "slug": "shemot-1",
+ "voice": 9,
+ "speed": 0.92,
+ "scenes": [
+  {
+   "type": "hero",
+   "say": [
+    "Um livro inteiro da Torá começa com uma simples lista de nomes.",
+    "Por quê? A resposta está escondida nas últimas letras."
+   ],
+   "shots": [
+    "14",
+    "11"
+   ]
+  },
+  {
+   "type": "title",
+   "say": [
+    "Parashá Shemot, primeira aliá.",
+    "Êxodo, capítulo um, do versículo um ao dezessete.",
+    "Três códigos. E o segundo explica como toda escravidão começa."
+   ],
+   "shots": [
+    "12",
+    "12",
+    "12"
+   ],
+   "title": "Shemot",
+   "he": "שמות",
+   "sub": "1ª aliá · leitura de domingo",
+   "ref": "Êxodo 1:1–17",
+   "date": "27 de dezembro de 2026  ·  17 de Tevet 5787"
+  },
+  {
+   "type": "hero",
+   "say": [
+    "Setenta pessoas da família de {Yaakov|Iaacóv} descem ao Egito.",
+    "Elas crescem, se multiplicam, e enchem a terra.",
+    "Então surge um novo rei, que não conhecia {Yosef|Iossêf}.",
+    "Ele tem medo daquele povo, e decide escravizá-lo."
+   ],
+   "shots": [
+    "14",
+    "17",
+    "15",
+    "03"
+   ],
+   "label": "A leitura"
+  },
+  {
+   "type": "verse",
+   "say": [
+    "“Estes são os nomes dos filhos de Israel.”",
+    "Rashi explica: {D’us|Dêus} conta o Seu povo pelo nome, como quem conta as estrelas.",
+    "Para o Faraó, eram números. Para o Eterno, cada um tinha um nome."
+   ],
+   "shots": [
+    "13",
+    "13",
+    "13"
+   ],
+   "label": "O detalhe",
+   "he": "ואלה שמות בני ישראל הבאים מצרימה",
+   "pt": "“E estes são os nomes dos filhos de Israel que vieram ao Egito.”",
+   "ref": "Êxodo 1:1"
+  },
+  {
+   "type": "finais",
+   "say": [
+    "Primeiro código espiritual. Olhe a última letra das cinco primeiras palavras.",
+    "{Hê|x}, {Tav|x}, {Yud|x}, {Lamed|x}, e {Mem|x}.",
+    "Reorganize as cinco, e surge {Tehilim|x}: os Salmos, o livro das orações de Davi.",
+    "E Egito, em hebraico, lembra a palavra estreito. O recado é este: quando a vida aperta, a primeira saída é a oração."
+   ],
+   "shots": [
+    "11",
+    "11",
+    "11",
+    "11"
+   ],
+   "label": "Código 1",
+   "words": [
+    "ואלה",
+    "שמות",
+    "בני",
+    "ישראל",
+    "הבאים"
+   ],
+   "result": "תהלים",
+   "tr": "Tehilim · Salmos",
+   "fonte": "Êxodo 1:1, letras finais"
+  },
+  {
+   "type": "split",
+   "say": [
+    "Segundo código espiritual. O Egito os escravizou com {parech|parérr}: dureza.",
+    "O Talmud divide essa palavra em duas: {pê|x}, boca, e {rach|x}, suave.",
+    "Primeiro vieram as palavras gentis. Só depois, a obrigação. A escravidão não começou com o chicote. Começou com boca suave."
+   ],
+   "shots": [
+    "15",
+    "15",
+    "03"
+   ],
+   "label": "Código 2",
+   "he": "פרך",
+   "tr1": "parech · dureza",
+   "a": "פה",
+   "b": "רך",
+   "ta": "boca",
+   "tb": "suave",
+   "ref": "Talmud, Sotá 11b"
+  },
+  {
+   "type": "verse",
+   "say": [
+    "Terceiro código espiritual: a lógica virada ao contrário. Um povo esmagado deveria diminuir.",
+    "Mas a Torá diz: quanto mais o Egito oprimia, mais o povo crescia.",
+    "É o segredo da semente. No escuro, debaixo da terra, sob pressão: é ali que ela brota."
+   ],
+   "shots": [
+    "03",
+    "03",
+    "17"
+   ],
+   "label": "Código 3",
+   "he": "וכאשר יענו אתו כן ירבה וכן יפרץ",
+   "pt": "“Quanto mais o oprimiam, mais ele se multiplicava e se espalhava.”",
+   "ref": "Êxodo 1:12"
+  },
+  {
+   "type": "hero",
+   "say": [
+    "E quem enfrenta o homem mais poderoso do mundo? Duas parteiras.",
+    "Shifrá e Puá. O Faraó manda matar os meninos. Elas se recusam.",
+    "A Torá diz por quê: elas temeram a {D’us|Dêus}.",
+    "E repare: o texto não diz o nome do Faraó. Mas guarda o nome das duas."
+   ],
+   "shots": [
+    "16",
+    "16",
+    "16",
+    "15"
+   ],
+   "label": "As parteiras"
+  },
+  {
+   "type": "hero",
+   "say": [
+    "O ensinamento do dia. Cuidado com a voz doce que, aos poucos, tira a sua liberdade.",
+    "Um vício, um medo, uma mentira: quase sempre começam com boca suave.",
+    "Mas existe outra voz: a que chama você pelo nome."
+   ],
+   "shots": [
+    "12",
+    "03",
+    "13"
+   ],
+   "label": "Ensinamento do dia",
+   "abre": "Ensinamento do dia",
+   "frase": "Cuidado com a voz doce que tira a sua liberdade."
+  },
+  {
+   "type": "practice",
+   "say": [
+    "A prática do dia. Chame alguém pelo nome, com atenção.",
+    "Pode ser o porteiro, a moça do caixa, um vizinho.",
+    "Ser visto pelo nome já é o começo da redenção."
+   ],
+   "shots": [
+    "17",
+    "17",
+    "13"
+   ],
+   "label": "Prática do dia",
+   "he": "שמות",
+   "tr": "Shemot · Nomes",
+   "abre": "Prática do dia",
+   "frase": "Chame alguém pelo nome, com atenção."
+  },
+  {
+   "type": "end",
+   "say": [
+    "A seguir, a segunda aliá: um bebê, um cesto e um rio.",
+    "Inscreva-se, compartilhe, e estude a parashá inteira, uma leitura de cada vez."
+   ],
+   "shots": [
+    "14",
+    "14"
+   ],
+   "title": "@LuzDaParasha3D",
+   "sub": "A seguir: 2ª aliá · Êxodo 1:18 – 2:10"
+  }
+ ],
+ "gancho": [
+  "Uma lista de nomes",
+  "que esconde um segredo"
+ ],
+ "fontes": [
+  "Êxodo 1:1–17",
+  "Rashi · Talmud, Sotá 11b"
+ ]
+}

@@ -1,0 +1,234 @@
+{
+ "slug": "shemot-2",
+ "voice": 9,
+ "speed": 0.92,
+ "scenes": [
+  {
+   "type": "hero",
+   "say": [
+    "O homem mais poderoso do mundo mandou lançar no rio todos os meninos.",
+    "E foi na casa dele que cresceu o bebê que mudaria tudo."
+   ],
+   "shots": [
+    "15",
+    "20"
+   ]
+  },
+  {
+   "type": "title",
+   "say": [
+    "Parashá Shemot, segunda aliá.",
+    "Êxodo, capítulos um e dois.",
+    "São quatro códigos. E o último está escondido no próprio nome."
+   ],
+   "shots": [
+    "18",
+    "18",
+    "18"
+   ],
+   "title": "Shemot",
+   "he": "שמות",
+   "sub": "2ª aliá · leitura de segunda-feira",
+   "ref": "Êxodo 1:18 – 2:10",
+   "date": "28 de dezembro de 2026  ·  18 de Tevet 5787"
+  },
+  {
+   "type": "hero",
+   "say": [
+    "As parteiras salvam os bebês. Então o Faraó ordena: todo menino será lançado no Nilo.",
+    "Uma mãe esconde o filho recém-nascido por três meses.",
+    "Quando não pode mais, coloca o menino num cesto, e o deixa entre os juncos.",
+    "A irmã fica de longe, para saber o que vai acontecer."
+   ],
+   "shots": [
+    "16",
+    "21",
+    "18",
+    "19"
+   ],
+   "label": "A leitura"
+  },
+  {
+   "type": "verse",
+   "say": [
+    "Primeiro código espiritual. A mãe olha o bebê, e a Torá diz: viu que ele era bom.",
+    "São quase as palavras da criação da luz: “e {D’us|Dêus} viu que a luz era boa.”",
+    "E o Talmud conta: quando ele nasceu, a casa inteira se encheu de luz."
+   ],
+   "shots": [
+    "21",
+    "21",
+    "21"
+   ],
+   "label": "Código 1",
+   "he": "ותרא אתו כי טוב הוא",
+   "pt": "“Ela viu que ele era bom.”",
+   "ref": "Êxodo 2:2 · Talmud, Sotá 12a"
+  },
+  {
+   "type": "verse",
+   "say": [
+    "Segundo código espiritual. O cesto se chama {tevá|tevá}.",
+    "Na Torá, essa palavra só aparece em duas histórias: na arca de Noé, e no cesto de Moshé.",
+    "Com Noé, uma arca salva a humanidade. Com Moshé, um cesto salva aquele que vai salvar o povo.",
+    "E {tevá|tevá} também quer dizer: palavra. Os mestres ensinam a entrar na oração como quem entra numa arca."
+   ],
+   "shots": [
+    "18",
+    "18",
+    "18",
+    "18"
+   ],
+   "label": "Código 2",
+   "he": "תבה",
+   "pt": "Tevá: arca, cesto… e palavra",
+   "ref": "Gênesis 6–9 · Êxodo 2"
+  },
+  {
+   "type": "verse",
+   "say": [
+    "Terceiro código espiritual. A filha do Faraó vê o cesto, e estende o braço.",
+    "A palavra {amatá|amatá} tem dois sentidos: sua serva, ou seu braço.",
+    "O Talmud conta que o cesto estava longe, e que o braço dela se alongou até alcançá-lo.",
+    "O segredo é este: faça a sua parte, mesmo quando parece longe demais."
+   ],
+   "shots": [
+    "20",
+    "20",
+    "20",
+    "20"
+   ],
+   "label": "Código 3",
+   "he": "ותשלח את אמתה",
+   "pt": "“E estendeu o seu braço.”",
+   "ref": "Êxodo 2:5 · Rashi · Talmud, Sotá 12a–12b"
+  },
+  {
+   "type": "letras",
+   "say": [
+    "Quarto código espiritual. Para entender: em hebraico, cada letra também é um número.",
+    "Somando as letras, toda palavra ganha um valor. E palavras de mesmo valor revelam uma ligação. Isso se chama {gematria|guemátria}."
+   ],
+   "shots": [
+    "11",
+    "11"
+   ],
+   "label": "Código 4"
+  },
+  {
+   "type": "sum",
+   "say": [
+    "Veja o nome Moshé, que quer dizer: das águas o tirei.",
+    "{Mem|x} vale quarenta, mais {Shin|x}, trezentos, mais {Hê|x}, cinco: trezentos e quarenta e cinco."
+   ],
+   "shots": [
+    "19",
+    "19"
+   ],
+   "label": "Código 4",
+   "letters": [
+    [
+     "מ",
+     40
+    ],
+    [
+     "ש",
+     300
+    ],
+    [
+     "ה",
+     5
+    ]
+   ],
+   "total": 345,
+   "fonte": "Êxodo 2:10"
+  },
+  {
+   "type": "mirror",
+   "say": [
+    "Agora, leia o nome de trás para a frente: {HaShem|Rashém}, o Nome.",
+    "As mesmas letras, e a mesma soma: trezentos e quarenta e cinco.",
+    "Quem foi tirado das águas passa a refletir Aquele que o tirou."
+   ],
+   "shots": [
+    "19",
+    "19",
+    "19"
+   ],
+   "label": "Código 4",
+   "frm": [
+    "מ",
+    "ש",
+    "ה"
+   ],
+   "to": [
+    "ה",
+    "ש",
+    "ם"
+   ],
+   "perm": [
+    2,
+    1,
+    0
+   ],
+   "tr1": "Moshé",
+   "tr2": "HaShem · o Nome",
+   "foot": "345 = 345"
+  },
+  {
+   "type": "hero",
+   "say": [
+    "O ensinamento do dia. A redenção não começou com um exército.",
+    "Começou com mulheres que disseram não ao medo: as parteiras, a mãe, a irmã, e a filha do próprio Faraó.",
+    "A luz entrou pela porta de quem teve coragem."
+   ],
+   "shots": [
+    "03",
+    "16",
+    "21"
+   ],
+   "label": "Ensinamento do dia",
+   "abre": "Ensinamento do dia",
+   "frase": "A redenção começa com quem diz não ao medo."
+  },
+  {
+   "type": "practice",
+   "say": [
+    "A prática do dia. Escolha uma frase da sua oração, e entre nela.",
+    "Diga devagar, uma palavra de cada vez.",
+    "Uma palavra dita com o coração já é uma arca."
+   ],
+   "shots": [
+    "18",
+    "18",
+    "19"
+   ],
+   "label": "Prática do dia",
+   "he": "תבה",
+   "tr": "Tevá · Arca e palavra",
+   "abre": "Prática do dia",
+   "frase": "Escolha uma frase da sua oração, e entre nela."
+  },
+  {
+   "type": "end",
+   "say": [
+    "A seguir, a terceira aliá: o príncipe que deixou o palácio.",
+    "Inscreva-se, compartilhe, e estude a parashá inteira."
+   ],
+   "shots": [
+    "22",
+    "22"
+   ],
+   "title": "@LuzDaParasha3D",
+   "sub": "A seguir: 3ª aliá · Êxodo 2:11–25"
+  }
+ ],
+ "gancho": [
+  "O bebê que cresceu",
+  "na casa do Faraó"
+ ],
+ "fontes": [
+  "Êxodo 1:18 – 2:10 · Gênesis 1 e 6–9",
+  "Talmud, Sotá 12a–12b · Rashi"
+ ]
+}
