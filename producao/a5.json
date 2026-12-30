@@ -159,12 +159,14 @@
    "say": [
     "Quarto código espiritual. Moshé diz: sou pesado de boca.",
     "O Egito escravizou com boca suave. A redenção vem por uma boca pesada, mas verdadeira.",
-    "E a resposta do Eterno é: Eu estarei com a tua boca."
+    "E a resposta do Eterno é: Eu estarei com a tua boca.",
+    "Assim, quem escuta Moshé percebe que a força não vem dele. Vem de quem o enviou."
    ],
    "shots": [
     "44",
     "44",
-    "44"
+    "44",
+    "28"
    ],
    "label": "Código 4",
    "he": "כי כבד פה וכבד לשון אנכי",
@@ -175,10 +177,12 @@
    "type": "hero",
    "say": [
     "O ensinamento do dia. O que assusta você pode virar apoio na sua mão.",
-    "Moshé só recuperou o cajado quando segurou aquilo de que fugia."
+    "Moshé viu a serpente, e fugiu. Então ouviu: estende a mão, e segura.",
+    "Quando ele segurou, ela voltou a ser cajado. O medo não some quando a gente foge. Ele muda quando a gente enfrenta."
    ],
    "shots": [
     "42",
+    "40",
     "02"
    ],
    "label": "Ensinamento do dia",
@@ -189,9 +193,11 @@
    "type": "practice",
    "say": [
     "A prática do dia. Pense em algo bom sobre alguém em quem você deixou de acreditar.",
-    "E diga isso a essa pessoa."
+    "E diga isso a essa pessoa.",
+    "Pode ser um filho, um irmão, um amigo. Ou você mesmo."
    ],
    "shots": [
+    "10",
     "10",
     "10"
    ],
