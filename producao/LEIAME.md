@@ -7,3 +7,4 @@
 - Estilo: sem amarelão, branco/ciano/ferrugem, texturas antigas, nada moderno nas cenas antigas, destaque para "Ensinamento do dia" e "Prática do dia".
 - Conferir texto hebraico, contas e fontes antes de gravar.
 - Capa: `capa.cjs` + `comcapa.sh` ("DESVENDE OS N CÓDIGOS ESPIRITUAIS / E MUDE SUA VIDA"); entra no 1º segundo do vídeo e vai em `videoThumbnailUrl`.
+- Nomes de pessoas e lugares sempre em português, na voz, na tela e no texto do post: Moisés, Jacó, Arão, Zípora, Jetro, Josué, Miriã, Horebe. O hebraico fica só para as palavras que são o código, sempre com a tradução ao lado.

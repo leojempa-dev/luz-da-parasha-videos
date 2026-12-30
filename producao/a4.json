@@ -38,9 +38,9 @@
    "type": "hero",
    "label": "A leitura",
    "say": [
-    "{Moshé|Moshé} cresceu no palácio do Egito.",
+    "Moisés cresceu no palácio do Egito.",
     "Agora é pastor no deserto. Mas seu povo continua escravo.",
-    "No monte {Chorev|Rorév}, ele vê um arbusto de espinhos em chamas."
+    "No monte Horebe, ele vê um arbusto de espinhos em chamas."
    ],
    "shots": [
     "12",
@@ -56,7 +56,7 @@
    "ref": "Êxodo 3:4",
    "say": [
     "O texto diz: o Eterno viu que ele se desviou para olhar, e o chamou.",
-    "Repare na ordem: primeiro, Moshé para. Só depois, a voz fala."
+    "Repare na ordem: primeiro, Moisés para. Só depois, a voz fala."
    ],
    "shots": [
     "05",
@@ -104,7 +104,7 @@
    "tr": "Ehyê asher Ehyê",
    "pt": "“Serei o que Serei”",
    "say": [
-    "Terceiro código espiritual: o Nome. {Moshé|Moshé} pergunta: se o povo perguntar quem me enviou, o que eu respondo?",
+    "Terceiro código espiritual: o Nome. Moisés pergunta: se o povo perguntar quem me enviou, o que eu respondo?",
     "E ouve três palavras: {Ehyê asher Ehyê|Érriê, ashér, Érriê}. Serei o que Serei."
    ],
    "shots": [
@@ -227,7 +227,7 @@
    "tr": "Hinêni · Eis-me aqui",
    "say": [
     "A prática do dia. Pare um minuto diante de algo que você vê todo dia.",
-    "Olhe de verdade. E responda como {Moshé|Moshé}: {Hinêni|Rinêni}. Eis-me aqui."
+    "E responda, como Moisés: {Hinêni|Rinêni}. Eis-me aqui."
    ],
    "shots": [
     "10",
