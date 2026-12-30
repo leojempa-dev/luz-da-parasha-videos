@@ -27,7 +27,7 @@
    "say": [
     "Parashá Shemot, quinta aliá.",
     "Êxodo, capítulos três e quatro.",
-    "São quatro códigos. E o último explica por que Moisés foi o escolhido."
+    "Hoje, quatro dos códigos desta passagem. E o último explica por que Moisés foi o escolhido."
    ],
    "shots": [
     "11",
@@ -206,6 +206,20 @@
    "tr": "Pakod · Lembrar",
    "abre": "Prática do dia",
    "frase": "Diga algo bom a alguém em quem você deixou de acreditar."
+  },
+  {
+   "type": "hero",
+   "say": [
+    "A pergunta do dia. Qual medo você vai enfrentar hoje?",
+    "Responda aqui, nos comentários."
+   ],
+   "shots": [
+    "02",
+    "02"
+   ],
+   "label": "Pergunta do dia",
+   "abre": "Pergunta do dia",
+   "frase": "Qual medo você vai enfrentar hoje?"
   },
   {
    "type": "end",
