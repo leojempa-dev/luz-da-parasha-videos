@@ -6,5 +6,6 @@
 - Quadros de conferência: `folhat.sh`; vídeo final: `rend.sh`.
 - Estilo: sem amarelão, branco/ciano/ferrugem, texturas antigas, nada moderno nas cenas antigas, destaque para "Ensinamento do dia" e "Prática do dia".
 - Conferir texto hebraico, contas e fontes antes de gravar.
-- Capa: `capa.cjs` + `comcapa.sh` ("DESVENDE OS N CÓDIGOS ESPIRITUAIS / E MUDE SUA VIDA"); entra no 1º segundo do vídeo e vai em `videoThumbnailUrl`.
 - Nomes de pessoas e lugares sempre em português, na voz, na tela e no texto do post: Moisés, Jacó, Arão, Zípora, Jetro, Josué, Miriã, Horebe. O hebraico fica só para as palavras que são o código, sempre com a tradução ao lado.
+- Capa: `capa_tema.cjs`, depois `fecha.sh`. Cada vídeo com capa DIFERENTE: uma palavra-chave gigante do acontecimento ou do ensinamento ("DESVENDE OS CÓDIGOS POR TRÁS DA / SARÇA ARDENTE", "DESVENDE OS CÓDIGOS PARA VENCER O / MEDO"), variando frase, posição do texto, cor da palavra e enquadramento. Nunca repetir a do dia anterior.
+- Não dar a entender que a passagem só tem N códigos: sem número na capa e no título; na voz, "hoje, quatro dos códigos desta passagem".
