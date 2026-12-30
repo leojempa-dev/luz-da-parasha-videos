@@ -6,3 +6,4 @@
 - Quadros de conferência: `folhat.sh`; vídeo final: `rend.sh`.
 - Estilo: sem amarelão, branco/ciano/ferrugem, texturas antigas, nada moderno nas cenas antigas, destaque para "Ensinamento do dia" e "Prática do dia".
 - Conferir texto hebraico, contas e fontes antes de gravar.
+- Capa: `capa.cjs` + `comcapa.sh` ("DESVENDE OS N CÓDIGOS ESPIRITUAIS / E MUDE SUA VIDA"); entra no 1º segundo do vídeo e vai em `videoThumbnailUrl`.
