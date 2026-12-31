@@ -17,3 +17,6 @@
 - Se o gerador de imagens terminar logo com código -4: a máquina mudou de processador. Recompilar com `cmake -B build -DGGML_NATIVE=OFF -DGGML_AVX=ON -DGGML_AVX2=ON -DGGML_FMA=ON -DGGML_F16C=ON -DGGML_BMI2=ON -DGGML_AVX512=ON -DGGML_AVX512_VNNI=ON` e `cmake --build build -j4 --target sd-cli` (1 a 2 minutos).
 - Limites vistos em 31/12/2026: Metricool grátis = 4 vídeos/mês no YouTube; Buffer grátis não publica no YouTube em automático (só lembrete). TikTok: Buffer por testar em 01/01. Até o dono decidir, o YouTube é programado por ele no app.
 - Voz íntima em teste (`intima:1 1.0`), escolha do dono pendente.
+- Capa: na grade do YouTube, o número de visualizações cobre a parte de baixo. Manter a última linha de texto acima de y≈1600 (de 1920).
+- Envio pelo app: o dono precisa escolher a miniatura (lápis na imagem) e pôr no começo do vídeo, senão o YouTube mostra um quadro do meio. Lembrar isso junto com título e descrição.
+- Voz em uso desde a 6ª aliá: íntima 1 (`intima:1 1.0`), escolhida pelo dono para teste.
