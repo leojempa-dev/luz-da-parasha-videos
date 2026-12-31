@@ -1,0 +1,214 @@
+{
+ "slug": "shemot-6",
+ "voice": 9,
+ "speed": 0.92,
+ "gancho": [
+  "O abraço que mudou",
+  "a história"
+ ],
+ "fontes": [
+  "Êxodo 4:18–31 · Deuteronômio 21:17",
+  "Salmos 85:11 · Midrash Shemot Rabá 5"
+ ],
+ "scenes": [
+  {
+   "type": "hero",
+   "say": [
+    "Dois irmãos passaram muitos anos separados.",
+    "E o reencontro deles muda a história de um povo."
+   ],
+   "shots": [
+    "52",
+    "50"
+   ]
+  },
+  {
+   "type": "title",
+   "say": [
+    "Parashá Shemot, sexta aliá.",
+    "Êxodo, capítulo quatro.",
+    "Hoje, quatro dos códigos desta passagem. E o último está escondido dentro de uma palavra."
+   ],
+   "shots": [
+    "11",
+    "11",
+    "11"
+   ],
+   "title": "Shemot",
+   "he": "שמות",
+   "sub": "6ª aliá · leitura de sexta-feira",
+   "ref": "Êxodo 4:18–31",
+   "date": "1 de janeiro de 2027  ·  22 de Tevet 5787"
+  },
+  {
+   "type": "hero",
+   "say": [
+    "Moisés vivia longe, cuidando de ovelhas. Agora, Deus manda ele voltar para o Egito.",
+    "Ele coloca a esposa e os filhos num jumento, pega o cajado, e vai.",
+    "No caminho, o irmão dele, Arão, vem ao seu encontro. Os dois chegam juntos, e falam com o povo."
+   ],
+   "shots": [
+    "51",
+    "51",
+    "52"
+   ],
+   "label": "A leitura"
+  },
+  {
+   "type": "sum",
+   "say": [
+    "Primeiro código. Deus manda dizer ao Faraó: este povo é o Meu filho mais velho. {bechor|x}.",
+    "Em hebraico, cada letra também é um número. {Bet|x} vale dois, mais {Kaf|x}, vinte, mais {Resh|x}, duzentos: duzentos e vinte e dois."
+   ],
+   "shots": [
+    "54",
+    "54"
+   ],
+   "label": "Código 1",
+   "letters": [
+    [
+     "ב",
+     2
+    ],
+    [
+     "כ",
+     20
+    ],
+    [
+     "ר",
+     200
+    ]
+   ],
+   "total": 222,
+   "fonte": "Êxodo 4:22"
+  },
+  {
+   "type": "hero",
+   "say": [
+    "Tudo dois! E, na Torá, o filho mais velho recebia o dobro da herança.",
+    "Ou seja: quem recebe mais, também cuida mais."
+   ],
+   "shots": [
+    "54",
+    "53"
+   ],
+   "label": "O dobro"
+  },
+  {
+   "type": "verse",
+   "say": [
+    "Segundo código. Arão encontra Moisés, e dá um beijo nele. Pense nas histórias de antes.",
+    "Caim e Abel. Esaú e Jacó. José e seus irmãos. Quase sempre havia inveja.",
+    "Arão era o mais velho, e o escolhido foi o mais novo. Mesmo assim, ele ficou feliz de coração.",
+    "Ou seja: a liberdade começa quando a gente para de competir com quem ama."
+   ],
+   "shots": [
+    "50",
+    "50",
+    "52",
+    "50"
+   ],
+   "label": "Código 2",
+   "he": "ויפגשהו וישק לו",
+   "pt": "“E o encontrou, e o beijou.”",
+   "ref": "Êxodo 4:14, 4:27"
+  },
+  {
+   "type": "verse",
+   "say": [
+    "Terceiro código. As palavras encontrar e beijar aparecem juntas também num Salmo.",
+    "A bondade e a verdade se encontraram. A justiça e a paz se beijaram.",
+    "Os sábios explicam: a bondade é Arão, e a verdade é Moisés.",
+    "Ou seja: verdade sem carinho machuca. Carinho sem verdade engana. A gente precisa dos dois."
+   ],
+   "shots": [
+    "11",
+    "50",
+    "50",
+    "50"
+   ],
+   "label": "Código 3",
+   "he": "חסד ואמת נפגשו",
+   "pt": "“A bondade e a verdade se encontraram.”",
+   "ref": "Salmos 85:11 · Midrash Shemot Rabá 5"
+  },
+  {
+   "type": "split",
+   "say": [
+    "Quarto código. Moisés achava que ninguém ia acreditar nele. Mas o texto diz: e o povo acreditou.",
+    "Em hebraico, {vayaamen|x}. Olhe dentro dessa palavra: ali está {amen|x}. Amém!",
+    "Ou seja: dizer amém não é só terminar uma oração. É dizer: eu acredito, eu confio."
+   ],
+   "shots": [
+    "53",
+    "53",
+    "53"
+   ],
+   "label": "Código 4",
+   "he": "ויאמן",
+   "tr1": "vayaamen · e acreditou",
+   "a": "וי",
+   "b": "אמן",
+   "ta": "e ele",
+   "tb": "amém",
+   "ref": "Êxodo 4:1, 4:31"
+  },
+  {
+   "type": "hero",
+   "say": [
+    "O ensinamento do dia. Fique feliz com a vitória do outro.",
+    "Arão não perdeu nada quando o irmão foi escolhido. Ele ganhou um irmão de volta. E, juntos, os dois levaram esperança a um povo inteiro."
+   ],
+   "shots": [
+    "50",
+    "53"
+   ],
+   "label": "Ensinamento do dia",
+   "abre": "Ensinamento do dia",
+   "frase": "Fique feliz com a vitória do outro."
+  },
+  {
+   "type": "practice",
+   "say": [
+    "A prática relacionada à leitura do dia. Arão saiu, e foi ao encontro do irmão.",
+    "Hoje, dê você o primeiro passo. Ligue para alguém da família, ou um amigo, que está longe."
+   ],
+   "shots": [
+    "55",
+    "55"
+   ],
+   "label": "Prática relacionada à leitura do dia",
+   "he": "לקראת",
+   "tr": "Likrat · Ao encontro",
+   "abre": "Prática relacionada|à leitura do dia",
+   "frase": "Dê o primeiro passo: ligue para quem está longe."
+  },
+  {
+   "type": "hero",
+   "say": [
+    "A pergunta do dia. Quem você gostaria de reencontrar?",
+    "Responda aqui, nos comentários."
+   ],
+   "shots": [
+    "52",
+    "52"
+   ],
+   "label": "Pergunta do dia",
+   "abre": "Pergunta do dia",
+   "frase": "Quem você gostaria de reencontrar?"
+  },
+  {
+   "type": "end",
+   "say": [
+    "Amanhã, a sétima aliá.",
+    "Inscreva-se, e compartilhe."
+   ],
+   "shots": [
+    "09",
+    "09"
+   ],
+   "title": "@LuzDaParasha3D",
+   "sub": "Amanhã: 7ª aliá · Êxodo 5:1 – 6:1"
+  }
+ ]
+}

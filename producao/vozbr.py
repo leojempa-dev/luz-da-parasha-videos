@@ -24,10 +24,14 @@ class Voz:
         s.m,s.v=v.split(':')
         if s.m in('trailer','trailer3'):
             import trailer as T;s.T=T;return
+        if s.m=='intima': # voz íntima 1 (31/12): pm_alex ~116 Hz, entoação viva, sem rouquidão
+            import trailer as T,intima as N;s.T=T;s.N=N;return
         if s.m=='kokoro':
             from kokoro_onnx import Kokoro;s.k=Kokoro('../kokoro-v1.0.onnx','../voices-v1.0.bin')
         else: s.k=Piper(s.v,4)
     def __call__(s,x,sp):
+        if s.m=='intima':
+            T=s.T;a=T.koko().create(T.neutro(fon(x)),voice='pm_alex',speed=sp,lang='pt-br',is_phonemes=True)[0];return s.N.natural(resample_poly(a,147,80),116)[0]
         if s.m=='trailer3': # opção 3 de vozes-trailer: 80 Hz, corpo 2.6, rouquidão .35
             T=s.T;a=T.koko().create(T.neutro(fon(x)),voice='pm_alex',speed=sp,lang='pt-br',is_phonemes=True)[0];return T.grave(resample_poly(a,147,80),80,2.6,.35,1.0)[0]
         if s.m=='trailer':

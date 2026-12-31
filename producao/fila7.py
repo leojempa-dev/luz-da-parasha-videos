@@ -1,0 +1,56 @@
+import subprocess,os,sys,time
+ST=" Photorealistic cinematic still from an epic historical film, vertical composition, natural light, dust in the air, shallow depth of field, 35mm film, highly detailed."
+M="a weathered Hebrew shepherd in his fifties with a thick dark beard streaked with grey, wearing a worn brown wool robe and a beige cloth head covering"
+C=[("01","A thorny desert bush engulfed in bright orange flames at night, its green branches and leaves intact and unburnt inside the fire, sparks rising into a deep starry sky, rocky desert ground."),
+("02",f"Wide shot of {M}, holding a long wooden staff, walking with a flock of sheep across a desert valley at golden sunset, mountains behind."),
+("03","Exhausted laborers in simple linen clothes carrying mud bricks and pulling ropes at a huge construction site in ancient Egypt, scaffolding, dust, harsh sun, pyramids far away."),
+("04",f"Seen from behind, {M}, holding a wooden staff, looks up at a massive rocky mountain at dusk, a small bright fire glowing far away on its slope."),
+("05",f"Close-up portrait of {M}, turning his head in wonder, warm firelight on his face, dark blue desert night behind him."),
+("06","A majestic giant cedar of Lebanon on a green hill at dawn, golden mist, sun rays through its wide horizontal branches."),
+("07","A small humble thorn bush alone on dry cracked desert ground, touched by a single golden ray of light at sunrise, vast empty desert behind."),
+("08",f"{M}, barefoot, kneeling on rocky ground before a burning desert bush at night, shielding his face with his robe, a pair of leather sandals on the ground beside him."),
+("09","A lone bearded Middle Eastern man in a worn wool cloak walking through a dark windy desert at dusk, cupping in his palm a tiny ancient open clay oil lamp with a small flame, simple terracotta saucer lamp, no metal, no glass, biblical era."),
+("10","A young woman in a modern coat standing still on a quiet city street at sunset, looking up at a tree glowing in golden light, blurred people hurrying past."),
+("11","An old blank parchment scroll with wooden rollers open on a dark wooden table, lit by a small clay oil lamp, a reed pen beside it, empty parchment without writing, view from above."),
+("12","Interior of a grand ancient Egyptian palace hall, tall painted columns, sunbeams falling through high windows, golden throne at the far end, no people."),
+("13","A crowd of people in ancient robes standing together at night in the desert, each holding a small clay oil lamp, warm light on their faces, starry sky above.")]
+PH="a powerful ancient Egyptian pharaoh with a gold and blue striped headdress and a broad gold collar"
+C+=[("14","A large Hebrew family caravan of men, women and children with donkeys and bundles walking across the desert toward the distant green Nile valley at golden hour, seen from behind."),
+("15",f"{PH}, sitting on a golden throne in a dark columned hall lit by torches, cold suspicious look, seen from slightly below."),
+("16","Two brave ancient Hebrew midwives in simple linen robes and head scarves, one older and one young, Middle Eastern, standing side by side in a dim mud-brick room, empty hands folded in front of them, soft daylight from a small window, a tiny open terracotta clay oil lamp on a mud shelf behind, determined kind faces, no metal, no glass, no lantern, biblical era."),
+("17","A busy ancient Hebrew village of mud-brick houses beside the Nile at sunrise, many families and children in the lanes, palm trees, smoke from clay ovens, high view."),
+("18","A woven papyrus basket sealed with pitch floating among tall green reeds on the calm Nile river at sunrise, soft golden mist, no people."),
+("19","A young Hebrew girl about ten years old in a simple long linen dress hiding behind tall river reeds, watching the river with hope, morning light."),
+("20","An elegant ancient Egyptian princess in a white linen dress and gold collar kneeling at the muddy edge of the Nile among tall reeds, leaning forward and stretching her bare arm toward a papyrus basket floating on the water surface in the foreground, the basket rests in the water, sunrise mist."),
+("21","A Hebrew mother in a simple robe holding her newborn baby wrapped in cloth inside a dark mud-brick room, the room filled with warm golden light, tender."),
+("22","A young bearded prince in fine Egyptian linen clothes standing on a ridge, looking down with sorrow at laborers working in a dusty brick field in ancient Egypt."),
+("23","A stone water well in the desert of Midian at golden hour, sheep drinking from a trough, a few shepherd women with jars, a tired traveler sitting beside the well."),
+("24","A lone fugitive in a dusty cloak walking away across endless desert dunes at sunrise, long shadow, footprints in the sand, seen from behind."),
+("26","A small green thorn bush far away in the middle of a vast quiet desert valley at blue twilight, wrapped in a soft gentle pale flame, calm steady glow, green leaves intact, a tiny lone shepherd silhouette standing at a distance, serene, peaceful, muted colors, wide shot."),
+("40","A long dark brown snake raising its head on desert sand in the foreground, behind it an old bearded shepherd in a worn brown wool robe and cream head wrap stepping back in fear with empty hands, rocky mountain, blue dusk, biblical era."),
+("41","Ancient Israelite elders with grey beards, Middle Eastern, wearing simple linen robes and head cloths, sitting close together in a dim mud-brick room listening intently with hope, a small clay oil lamp on the ground, no glass, no metal, biblical era."),
+("45","A dying old man with a white beard lying on a low simple wooden bed with linen sheets inside a windowless mud-brick chamber in ancient Egypt, holding the hand of a younger bearded man who leans in to listen, family standing in shadow behind, warm light of a small clay oil lamp, solemn and tender, no window, no glass, biblical era."),
+("42","Close view of an old shepherd's weathered hand firmly gripping a long plain wooden staff planted in desert sand, brown wool sleeve, mountain blurred behind, blue dusk light, no snake."),
+("44","An old bearded shepherd in a brown wool robe and cream head wrap kneeling on a rocky mountainside at night, looking up at a starry sky, one hand on his chest, humble and uncertain expression, soft light on his face, no fire, biblical era."),
+("28","Wide shot of a green thorn bush burning in a rocky desert valley at blue dusk, the whole bush wrapped in many soft translucent golden flames, tall flames rising through all of its branches, green leaves still visible inside the fire and not burnt, warm light on the surrounding stones and sand, mountain silhouette behind, wide empty space around the bush, calm, reverent, no people, no logs, no smoke."),
+("27","A green thorn bush in a rocky desert at blue twilight, seen from a respectful distance, calm slender golden flames rising gently among its branches and above it, the leaves stay fresh and green and unburnt, a faint soft glow on the sand, quiet serene holy atmosphere, muted colors, no smoke, no sparks, no people."),
+("25","A crowd of exhausted ancient Israelite slaves, Semitic Middle Eastern men and women with olive skin, curly dark hair and beards, wearing torn dusty linen tunics and head cloths, looking up to the night sky, some hands raised, soft moonlight breaking through dark clouds above, mud brick walls behind them, ancient Egypt.")]
+A="an elderly Middle Eastern man with a long white beard, wearing a cream linen robe and a white cloth head wrap"
+C+=[("50",f"Two elderly brothers embracing with deep emotion in a rocky desert valley at the foot of a mountain, one is {M}, the other is {A}, eyes closed, both faces visible in the upper half, soft blue dawn light, biblical era."),
+("51",f"{M}, holding a long wooden staff, leading a grey donkey that carries his wife in a dusty blue robe and two small boys, crossing a vast rocky desert at early morning, wide shot, biblical era."),
+("52",f"{A}, walking alone across a vast rocky desert toward a distant mountain, hopeful smile, wind in his robe, footprints behind him, pale morning light, biblical era."),
+("53","A large crowd of ancient Israelite men, women and children, Middle Eastern, in simple dusty linen tunics and head cloths, in the lane of a mud-brick village, faces full of tears and joy and hope, some bowing their heads, soft dawn light, biblical era, no glass, no metal."),
+("54","An ancient Middle Eastern Hebrew father with a dark beard in a simple linen robe standing with his hand on the shoulder of his young firstborn son about ten years old, both looking at the horizon at dawn, mud-brick houses behind, tender and proud, biblical era."),
+("55","Two middle-aged brothers in modern casual jackets hugging warmly at the open front door of a simple house in the evening, soft light from inside, emotional reunion, present day.")]
+ORD="50 51 53 52 54 55".split()
+D=dict(C);C=[(n,D[n]) for n in ORD]
+only=sys.argv[1:]
+for n,p in C:
+    o=f'img/{n}.png'
+    if (only and n not in only) or os.path.exists(o): continue
+    t=time.time()
+    cmd=['sd/build/bin/sd-cli','--diffusion-model','z-image-turbo-Q4_K_M.gguf','--vae','diffusion_pytorch_model.safetensors','--llm','Qwen3-4B-Q8_0.gguf','-p',p+ST,'--cfg-scale','1.0','--steps','8','-W','576','-H','1024','-s','33','--diffusion-fa','-t','4','-o',o]
+    for extra in ([],['--vae-tiling']): # sem mosaico é mais rápido; se faltar memória, repete com mosaico
+        r=subprocess.run(cmd+extra,stdout=open(f'img/{n}.log','w'),stderr=subprocess.STDOUT)
+        if r.returncode==0 and os.path.exists(o): break
+    print(n,r.returncode,round(time.time()-t),'s',flush=True)
