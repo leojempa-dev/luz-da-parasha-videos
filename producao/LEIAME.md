@@ -21,3 +21,5 @@
 - Envio pelo app: o dono precisa escolher a miniatura (lápis na imagem) e pôr no começo do vídeo, senão o YouTube mostra um quadro do meio. Lembrar isso junto com título e descrição.
 - Voz em uso desde a 6ª aliá: íntima 1 (`intima:1 1.0`), escolhida pelo dono para teste.
 - Ritmo semanal (pedido do dono, 31/12/2026): ele programa a semana inteira no YouTube de uma vez, todo sábado. Entregar até sexta, antes do pôr do sol, os 7 vídeos de domingo a sábado seguintes, cada um com título, descrição, data/hora e lembrete da miniatura.
+- Numeração hebraica x morphhb: morphhb usa a numeração das Bíblias cristãs em Êxodo 8 (hebraico 8:n = morphhb 8:n+4). Citar sempre a hebraica, como no calendário.
+- `vaera.py` gera os roteiros v1–v7 da semana (modelo para as próximas semanas); `narra.sh` narra e transcreve em lote.
